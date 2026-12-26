@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/anjalikadyan/leetcode-questions/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/anjalikadyan/leetcode-questions/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/anjalikadyan/leetcode-questions/tree/master/0242-valid-anagram) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/anjalikadyan/leetcode-questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/anjalikadyan/leetcode-questions/tree/master/0647-palindromic-substrings) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/anjalikadyan/leetcode-questions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0100-same-tree) |
 | [0133-clone-graph](https://github.com/anjalikadyan/leetcode-questions/tree/master/0133-clone-graph) |
 | [0226-invert-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/anjalikadyan/leetcode-questions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0672-bulb-switcher-ii](https://github.com/anjalikadyan/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/anjalikadyan/leetcode-questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0572-subtree-of-another-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anjalikadyan/leetcode-questions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
@@ -396,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0100-same-tree) |
 | [0133-clone-graph](https://github.com/anjalikadyan/leetcode-questions/tree/master/0133-clone-graph) |
 | [0226-invert-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/anjalikadyan/leetcode-questions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0572-subtree-of-another-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0572-subtree-of-another-tree) |
 | [0672-bulb-switcher-ii](https://github.com/anjalikadyan/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
@@ -405,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0572-subtree-of-another-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anjalikadyan/leetcode-questions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Recursion
@@ -487,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/anjalikadyan/leetcode-questions/tree/master/0295-find-median-from-data-stream) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/anjalikadyan/leetcode-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Data Stream
 |  |
 | ------- |
